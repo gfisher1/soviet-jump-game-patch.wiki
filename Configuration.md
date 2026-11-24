@@ -50,3 +50,6 @@ RegisterWithServer = true   ; advertise hosted matches to the backend
 | `PRACTICE` | Play the tutorial offline (always works) |
 | `MATCHMAKING` / **F8** | Host a local match on a real map with bots |
 | **F6** | Join the server in `Server.DirectConnectAddress` |
+
+The game's own **Rooms** / private-match (room code) and **server/region selection** menu
+entries do **not** work — they still call the shut-down live services.

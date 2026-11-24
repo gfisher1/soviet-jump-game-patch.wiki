@@ -26,6 +26,9 @@ Works on **Windows** and **Linux (Steam Proton)**.
 - ✅ **Playable offline**: `PRACTICE` starts the game's own local Bolt server
 - ✅ **Solo bot match**: `MATCHMAKING` (or `F8`) hosts a local server on a real map with bots
 - ✅ **Server browser** + **config-file direct connect**
+- ❌ The game's own **Rooms** (private match / room code) and **server/region selection**
+  menu entries do **not** work — they still call the shut-down live services. Use
+  `PRACTICE`, `MATCHMAKING` (`F8`) or `F6` instead.
 - ⚠️ Verified in a headless Wine test environment; your real GPU/Proton session may vary
 
 ![Main menu](https://git.gfi.sh/gfisher/soviet-jump-game-patch/raw/branch/main/docs/screenshot-menu.png)
