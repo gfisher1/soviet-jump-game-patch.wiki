@@ -1,0 +1,51 @@
+# Soviet Jump Game — Patch
+
+A client-side patch that revives **Soviet Jump Game** (Steam AppID `1072710`, by
+Fantastic Passion / Game Grumps) after its live services were shut down.
+
+The game logs in through a chain that is now dead:
+
+```
+Steam  ──►  PlayFab (LoginWithSteam)  ──►  api.fantasticpassion.games/authenticate
+```
+
+PlayFab now answers `This request is not allowed due to API usage limits for the
+title.`, the custom backend domain no longer exists, and the client sits forever on the
+"authentication" screen.
+
+This patch (a **BepInEx 5 / Harmony** plugin) short-circuits that dead gate so the game
+reaches the main menu, can play offline (**Practice**), can host a **local match with
+bots**, and can **join servers** from the companion backend
+([soviet-jump-game-server](https://git.gfi.sh/gfisher/soviet-jump-game-server)).
+
+Works on **Windows** and **Linux (Steam Proton)**.
+
+## Status
+
+- ✅ Past the dead authentication screen → main menu
+- ✅ **Playable offline**: `PRACTICE` starts the game's own local Bolt server
+- ✅ **Solo bot match**: `MATCHMAKING` (or `F8`) hosts a local server on a real map with bots
+- ✅ **Server browser** + **config-file direct connect**
+- ⚠️ Verified in a headless Wine test environment; your real GPU/Proton session may vary
+
+![Main menu](https://git.gfi.sh/gfisher/soviet-jump-game-patch/raw/branch/main/docs/screenshot-menu.png)
+
+## Documentation
+
+| Page | What's in it |
+| --- | --- |
+| [Installation](Installation) | Requirements, one-click install, uninstall |
+| [Configuration](Configuration) | Every config key and control, with defaults |
+| [How It Works](How-It-Works) | What the plugin patches, and why |
+| [Building](Building) | Compile `SjgPatch.dll` yourself |
+| [Troubleshooting](Troubleshooting) | Common problems and fixes |
+
+## Legal / disclaimer
+
+Reverse-engineered for interoperability and preservation, with the developer's
+permission, using a legally purchased copy. No copyrighted game assets are included —
+you must own the game.
+
+## License
+
+MIT — see [LICENSE](https://git.gfi.sh/gfisher/soviet-jump-game-patch/src/branch/main/LICENSE).
