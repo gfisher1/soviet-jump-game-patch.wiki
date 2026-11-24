@@ -24,7 +24,12 @@ Works on **Windows** and **Linux (Steam Proton)**.
 
 - ✅ Past the dead authentication screen → main menu
 - ✅ **Playable offline**: `PRACTICE` starts the game's own local Bolt server
+- ✅ **Click-to-play online**: `MATCHMAKING` connects to the default server automatically —
+  no setup, no hotkeys. If it can't reach one it falls back to a local match, so you're never
+  stuck.
 - ✅ **Solo bot match**: `MATCHMAKING` (or `F8`) hosts a local server on a real map with bots
+- ✅ **Never waiting**: empty lobbies are backfilled with bots, and bots give their slots up as
+  real players join
 - ✅ **Server browser** + **config-file direct connect**
 - ❌ The game's own **Rooms** (private match / room code) and **server/region selection**
   menu entries do **not** work — they still call the shut-down live services. Use
