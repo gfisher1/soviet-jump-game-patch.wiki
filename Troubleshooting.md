@@ -12,5 +12,5 @@
 ## Where to look
 
 - **Plugin log:** `<game>/BepInEx/LogOutput.log`
-- **Backend log:** stdout of the [`soviet-jump-game-server`](https://git.gfi.sh/gfisher/soviet-jump-game-server)
+- **Backend log:** stdout of the [`soviet-jump-game-server`](https://github.com/gfisher1/soviet-jump-game-server)
   container/process

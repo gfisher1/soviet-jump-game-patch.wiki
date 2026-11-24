@@ -16,7 +16,7 @@ title.`, the custom backend domain no longer exists, and the client sits forever
 This patch (a **BepInEx 5 / Harmony** plugin) short-circuits that dead gate so the game
 reaches the main menu, can play offline (**Practice**), can host a **local match with
 bots**, and can **join servers** from the companion backend
-([soviet-jump-game-server](https://git.gfi.sh/gfisher/soviet-jump-game-server)).
+([soviet-jump-game-server](https://github.com/gfisher1/soviet-jump-game-server)).
 
 Works on **Windows** and **Linux (Steam Proton)**.
 
@@ -31,7 +31,7 @@ Works on **Windows** and **Linux (Steam Proton)**.
   `PRACTICE`, `MATCHMAKING` (`F8`) or `F6` instead.
 - ⚠️ Verified in a headless Wine test environment; your real GPU/Proton session may vary
 
-![Main menu](https://git.gfi.sh/gfisher/soviet-jump-game-patch/raw/branch/main/docs/screenshot-menu.png)
+![Main menu](https://github.com/gfisher1/soviet-jump-game-patch/raw/main/docs/screenshot-menu.png)
 
 ## Documentation
 
@@ -51,4 +51,4 @@ you must own the game.
 
 ## License
 
-MIT — see [LICENSE](https://git.gfi.sh/gfisher/soviet-jump-game-patch/src/branch/main/LICENSE).
+MIT — see [LICENSE](https://github.com/gfisher1/soviet-jump-game-patch/blob/main/LICENSE).

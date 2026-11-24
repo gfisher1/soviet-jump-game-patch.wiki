@@ -3,14 +3,14 @@
 ## Requirements
 
 - The retail game (bring your own, legally obtained copy).
-- **Nothing else.** The [release download](https://git.gfi.sh/gfisher/soviet-jump-game-patch/releases)
+- **Nothing else.** The [release download](https://github.com/gfisher1/soviet-jump-game-patch/releases)
   bundles everything — BepInEx *and* the built plugin — so there is nothing to install and
   no internet connection is needed.
 
 ## Install (recommended)
 
 Download the latest `sjg-patch-*.zip` from the
-[releases page](https://git.gfi.sh/gfisher/soviet-jump-game-patch/releases) and unzip it
+[releases page](https://github.com/gfisher1/soviet-jump-game-patch/releases) and unzip it
 anywhere. It contains the loader, the plugin and the installers.
 
 **Windows:** double-click **`Install.bat`**. It finds the game automatically (drag the game
